@@ -21,7 +21,7 @@ concurrency:
 
 jobs:
   update-files:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
     outputs:
       pushed: ${{ steps.publish.outputs.pushed }}
       published_sha: ${{ steps.publish.outputs.published_sha }}
